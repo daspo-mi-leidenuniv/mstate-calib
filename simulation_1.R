@@ -1,6 +1,6 @@
 ###
 ### This program sets the parameters of the simulation and generates
-### 1000 datasets containing 1000 sujbects each
+### 1000 datasets containing 1000 subjects each
 ###
 library(foreach)
 library(doParallel)
