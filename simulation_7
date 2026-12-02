@@ -1,4 +1,4 @@
-### This function will get the mean calibration data from the small sample analysis, calculate the bias in the estimtea of mean calibration,
+### This function will get the mean calibration data from the small sample analysis, calculate the bias in the estimtes of mean calibration,
 ### and get in format for plotting, for a given scenario, n.cohort and n.pctls
 
 combine_mean_plotdata <- function(scen, n.cohort, n.pctls, type, sens = FALSE){
