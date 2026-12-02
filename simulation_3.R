@@ -62,7 +62,7 @@ tp.pred[[3]] <- dplyr::mutate(tp.true,
                               tp5 = tp5/(tp1 + tp2 + tp3 + tp4 + tp5)) |>
   dplyr::select(tp1, tp2, tp3, tp4, tp5)
 
-### Need to create the censoring variable which will be used to estimate th weights when assessing calibration
+### Need to create the censoring variable which will be used to estimate the weights when assessing calibration
 ### dtcens is time until either censored, or entering an absorbing state
 ### dtcens.s == 1 if individual is censored, dtcens.s == 0 if absorbing state is entered
 ### Also add an "id" variable which is required for calibmsm functionality
@@ -90,7 +90,7 @@ data.pop.mstate <- readRDS(paste("/censC2/pop.mstate.dgm1.", scen, ".RData", sep
 data.pop.raw <- readRDS(paste("/censC2/pop.raw.dgm1.", scen, ".RData", sep = ""))
 tmat <- readRDS(paste("/censC2/tmat.dgm1.RData", sep = ""))
 
-### Extract all individuals, which is what we're doing the large sample analysis with
+### Extract all individuals
 data.mstate <- data.pop.mstate
 data.raw <- data.pop.raw
 str(data.mstate)
@@ -139,7 +139,7 @@ tp.pred[[3]] <- dplyr::mutate(tp.true,
                               tp5 = tp5/(tp1 + tp2 + tp3 + tp4 + tp5)) |>
   dplyr::select(tp1, tp2, tp3, tp4, tp5)
 
-### Need to create the censoring variable which will be used to estimate th weights when assessing calibration
+### Need to create the censoring variable which will be used to estimate the weights when assessing calibration
 ### dtcens is time until either censored, or entering an absorbing state
 ### dtcens.s == 1 if individual is censored, dtcens.s == 0 if absorbing state is entered
 ### Also add an "id" variable which is required for calibmsm functionality
@@ -170,7 +170,7 @@ data.pop.mstate <- readRDS(paste("/censC3/pop.mstate.dgm1.", scen, ".RData", sep
 data.pop.raw <- readRDS(paste("/censC3/pop.raw.dgm1.", scen, ".RData", sep = ""))
 tmat <- readRDS(paste("/censC3/tmat.dgm1.RData", sep = ""))
 
-### Extract all individuals, which is what we're doing the large sample analysis with
+### Extract all individuals
 data.mstate <- data.pop.mstate
 data.raw <- data.pop.raw
 str(data.mstate)
@@ -219,7 +219,7 @@ tp.pred[[3]] <- dplyr::mutate(tp.true,
                               tp5 = tp5/(tp1 + tp2 + tp3 + tp4 + tp5)) |>
   dplyr::select(tp1, tp2, tp3, tp4, tp5)
 
-### Need to create the censoring variable which will be used to estimate th weights when assessing calibration
+### Need to create the censoring variable which will be used to estimate the weights when assessing calibration
 ### dtcens is time until either censored, or entering an absorbing state
 ### dtcens.s == 1 if individual is censored, dtcens.s == 0 if absorbing state is entered
 ### Also add an "id" variable which is required for calibmsm functionality
@@ -248,7 +248,7 @@ data.pop.mstate <- readRDS(paste("/censC4/pop.mstate.dgm1.", scen, ".RData", sep
 data.pop.raw <- readRDS(paste("/censC4/pop.raw.dgm1.", scen, ".RData", sep = ""))
 tmat <- readRDS(paste("/censC4/tmat.dgm1.RData", sep = ""))
 
-### Extract all individuals, which is what we're doing the large sample analysis with
+### Extract all individuals
 data.mstate <- data.pop.mstate
 data.raw <- data.pop.raw
 str(data.mstate)
@@ -297,7 +297,7 @@ tp.pred[[3]] <- dplyr::mutate(tp.true,
                               tp5 = tp5/(tp1 + tp2 + tp3 + tp4 + tp5)) |>
   dplyr::select(tp1, tp2, tp3, tp4, tp5)
 
-### Need to create the censoring variable which will be used to estimate th weights when assessing calibration
+### Need to create the censoring variable which will be used to estimate the weights when assessing calibration
 ### dtcens is time until either censored, or entering an absorbing state
 ### dtcens.s == 1 if individual is censored, dtcens.s == 0 if absorbing state is entered
 ### Also add an "id" variable which is required for calibmsm functionality
@@ -325,7 +325,7 @@ data.pop.mstate <- readRDS(paste("/censC5/pop.mstate.dgm1.", scen, ".RData", sep
 data.pop.raw <- readRDS(paste("/censC5/pop.raw.dgm1.", scen, ".RData", sep = ""))
 tmat <- readRDS(paste("/censC5/tmat.dgm1.RData", sep = ""))
 
-### Extract all individuals, which is what we're doing the large sample analysis with
+### Extract all individuals
 data.mstate <- data.pop.mstate
 data.raw <- data.pop.raw
 str(data.mstate)
@@ -374,7 +374,7 @@ tp.pred[[3]] <- dplyr::mutate(tp.true,
                               tp5 = tp5/(tp1 + tp2 + tp3 + tp4 + tp5)) |>
   dplyr::select(tp1, tp2, tp3, tp4, tp5)
 
-### Need to create the censoring variable which will be used to estimate th weights when assessing calibration
+### Need to create the censoring variable which will be used to estimate the weights when assessing calibration
 ### dtcens is time until either censored, or entering an absorbing state
 ### dtcens.s == 1 if individual is censored, dtcens.s == 0 if absorbing state is entered
 ### Also add an "id" variable which is required for calibmsm functionality
@@ -452,7 +452,7 @@ tp.pred[[3]] <- dplyr::mutate(tp.true,
                               tp5 = tp5/(tp1 + tp2 + tp3 + tp4 + tp5)) |>
   dplyr::select(tp1, tp2, tp3, tp4, tp5)
 
-### Need to create the censoring variable which will be used to estimate th weights when assessing calibration
+### Need to create the censoring variable which will be used to estimate the weights when assessing calibration
 ### dtcens is time until either censored, or entering an absorbing state
 ### dtcens.s == 1 if individual is censored, dtcens.s == 0 if absorbing state is entered
 ### Also add an "id" variable which is required for calibmsm functionality
@@ -530,7 +530,7 @@ tp.pred[[3]] <- dplyr::mutate(tp.true,
                               tp5 = tp5/(tp1 + tp2 + tp3 + tp4 + tp5)) |>
   dplyr::select(tp1, tp2, tp3, tp4, tp5)
 
-### Need to create the censoring variable which will be used to estimate th weights when assessing calibration
+### Need to create the censoring variable which will be used to estimate the weights when assessing calibration
 ### dtcens is time until either censored, or entering an absorbing state
 ### dtcens.s == 1 if individual is censored, dtcens.s == 0 if absorbing state is entered
 ### Also add an "id" variable which is required for calibmsm functionality
