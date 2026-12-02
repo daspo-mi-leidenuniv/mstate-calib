@@ -1,6 +1,7 @@
 ###
-### This program will prep the data ready to calculate calibration for the cohort size and scenario of interest
-### Aalen-Johansen estimator of the entire cohort will be calculated
+### This program prepares a dataset for each of the 7 censoring scenarios and 
+### calculates three types of "predicted" transition probabilities:
+### one set of perfectly calibrated and two sets of miscalibrated transition probabilities.
 ###
 
 #-------------------------------C1----------------------------
