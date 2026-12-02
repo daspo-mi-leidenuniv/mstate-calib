@@ -17,8 +17,8 @@ The simulation study aims to evaluate the performance of:
   - ` simulation_4_mean.R `,  ` simulation_4_mean.slurm `run the assessment of mean calibration in the small sample simulation.
   - `simulation_5_moderate.R `,  ` simulation_5_moderate.slurm ` run the assessment of moderate calibration in the small sample simulation.
   - `simulation_6.R `, `simulation_6.slurm `  estimate the true calibration curves.
-  - `simulation_7.R `, calculates and plot the bias in the estimtes of mean calibration.
-  - `simulation_8.R `, produces calibration plots.
+  - `simulation_7.R ` calculates and plot the bias in the estimtes of mean calibration.
+  - `simulation_8.R ` produces calibration plots.
   
 ## Software
 - R software.
